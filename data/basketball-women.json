@@ -350,9 +350,9 @@
      "day": null,
      "venue": "Sinan Erdem Spor Salonu",
      "city": "İstanbul",
-     "status": "scheduled",
-     "home_score": null,
-     "away_score": null,
+     "status": "finished",
+     "home_score": 73,
+     "away_score": 69,
      "score_note": "",
      "url": "",
      "source": "tbf",
@@ -744,10 +744,10 @@
   },
   "2026-27/basketball-women/kadinlar-basketbol-super-ligi/r09": {
    "uid": "2026-27-basketball-women-kadinlar-basketbol-super-ligi-r09-away@beyzakiper.github.io",
-   "sequence": 2,
-   "hash": "b5f3005b895403a3",
+   "sequence": 3,
+   "hash": "db87d85a54fe29ea",
    "created": "2026-09-25T23:58:48Z",
-   "last_modified": "2026-09-26T01:41:22Z"
+   "last_modified": "2026-11-28T20:18:14Z"
   },
   "2026-27/basketball-women/kadinlar-basketbol-super-ligi/r10": {
    "uid": "2026-27-basketball-women-kadinlar-basketbol-super-ligi-r10-home@beyzakiper.github.io",
