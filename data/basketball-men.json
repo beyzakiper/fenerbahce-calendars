@@ -271,9 +271,9 @@
      "day": null,
      "venue": "Ulker Sports And Event Hall",
      "city": "",
-     "status": "scheduled",
-     "home_score": null,
-     "away_score": null,
+     "status": "finished",
+     "home_score": 115,
+     "away_score": 81,
      "score_note": "",
      "url": "https://www.euroleaguebasketball.net/euroleague/game-center/2026/g/117/",
      "source": "euroleague",
@@ -294,9 +294,9 @@
      "day": null,
      "venue": "Unipol Forum",
      "city": "",
-     "status": "scheduled",
-     "home_score": null,
-     "away_score": null,
+     "status": "finished",
+     "home_score": 78,
+     "away_score": 70,
      "score_note": "",
      "url": "https://www.euroleaguebasketball.net/euroleague/game-center/2026/g/123/",
      "source": "euroleague",
@@ -317,9 +317,9 @@
      "day": null,
      "venue": "Palau Blaugrana",
      "city": "",
-     "status": "scheduled",
-     "home_score": null,
-     "away_score": null,
+     "status": "finished",
+     "home_score": 77,
+     "away_score": 83,
      "score_note": "",
      "url": "https://www.euroleaguebasketball.net/euroleague/game-center/2026/g/133/",
      "source": "euroleague",
@@ -382,9 +382,9 @@
      "away": "Hapoel IBI Tel Aviv",
      "leg": "",
      "round_label": "17. Hafta",
-     "kickoff": "2026-12-15T17:45:00Z",
+     "kickoff": "2026-12-15T19:15:00Z",
      "day": null,
-     "venue": "Ulker Sports And Event Hall",
+     "venue": "Bmw Park",
      "city": "",
      "status": "scheduled",
      "home_score": null,
@@ -405,9 +405,9 @@
      "away": "Maccabi Rapyd Tel Aviv",
      "leg": "",
      "round_label": "18. Hafta",
-     "kickoff": "2026-12-17T17:45:00Z",
+     "kickoff": "2026-12-17T19:00:00Z",
      "day": null,
-     "venue": "Ulker Sports And Event Hall",
+     "venue": "Bmw Park",
      "city": "",
      "status": "scheduled",
      "home_score": null,
@@ -424,7 +424,7 @@
      "competition": "euroleague",
      "stage": "r19",
      "side": "away",
-     "home": "Besiktas Istanbul",
+     "home": "Besiktas Fuzul Istanbul",
      "away": "Fenerbahce Tarfin Istanbul",
      "leg": "",
      "round_label": "19. Hafta",
@@ -540,7 +540,7 @@
      "stage": "r24",
      "side": "home",
      "home": "Fenerbahce Tarfin Istanbul",
-     "away": "Besiktas Istanbul",
+     "away": "Besiktas Fuzul Istanbul",
      "leg": "",
      "round_label": "24. Hafta",
      "kickoff": "2027-01-21T17:45:00Z",
@@ -819,7 +819,7 @@
      "away": "Olympiacos Piraeus",
      "leg": "",
      "round_label": "36. Hafta",
-     "kickoff": "2027-04-06T17:45:00Z",
+     "kickoff": "2027-04-06T17:30:00Z",
      "day": null,
      "venue": "Ulker Sports And Event Hall",
      "city": "",
@@ -1906,24 +1906,24 @@
   },
   "2026-27/basketball-men/euroleague/r12": {
    "uid": "2026-27-basketball-men-euroleague-r12-home@beyzakiper.github.io",
-   "sequence": 3,
-   "hash": "e940d11b7cf2ef7f",
+   "sequence": 4,
+   "hash": "9ddff6b30027492a",
    "created": "2026-09-25T22:56:06Z",
-   "last_modified": "2026-09-26T02:36:08Z"
+   "last_modified": "2026-11-29T20:40:48Z"
   },
   "2026-27/basketball-men/euroleague/r13": {
    "uid": "2026-27-basketball-men-euroleague-r13-away@beyzakiper.github.io",
-   "sequence": 3,
-   "hash": "c11fc9106aad1915",
+   "sequence": 4,
+   "hash": "12022d8caf9da452",
    "created": "2026-09-25T22:56:06Z",
-   "last_modified": "2026-09-26T02:36:08Z"
+   "last_modified": "2026-11-29T20:40:48Z"
   },
   "2026-27/basketball-men/euroleague/r14": {
    "uid": "2026-27-basketball-men-euroleague-r14-away@beyzakiper.github.io",
-   "sequence": 3,
-   "hash": "8a323029fcd6cbd5",
+   "sequence": 4,
+   "hash": "759a41deb40d9eaf",
    "created": "2026-09-25T22:56:06Z",
-   "last_modified": "2026-09-26T02:36:08Z"
+   "last_modified": "2026-11-29T20:40:48Z"
   },
   "2026-27/basketball-men/euroleague/r15": {
    "uid": "2026-27-basketball-men-euroleague-r15-home@beyzakiper.github.io",
@@ -1941,24 +1941,24 @@
   },
   "2026-27/basketball-men/euroleague/r17": {
    "uid": "2026-27-basketball-men-euroleague-r17-home@beyzakiper.github.io",
-   "sequence": 3,
-   "hash": "d34f430b5539867d",
+   "sequence": 4,
+   "hash": "3667327305ebe948",
    "created": "2026-09-25T22:56:06Z",
-   "last_modified": "2026-09-26T02:36:08Z"
+   "last_modified": "2026-11-29T20:40:48Z"
   },
   "2026-27/basketball-men/euroleague/r18": {
    "uid": "2026-27-basketball-men-euroleague-r18-home@beyzakiper.github.io",
-   "sequence": 3,
-   "hash": "c09d052b6d51f637",
+   "sequence": 4,
+   "hash": "56a24a4937003fed",
    "created": "2026-09-25T22:56:06Z",
-   "last_modified": "2026-09-26T02:36:08Z"
+   "last_modified": "2026-11-29T20:40:48Z"
   },
   "2026-27/basketball-men/euroleague/r19": {
    "uid": "2026-27-basketball-men-euroleague-r19-away@beyzakiper.github.io",
-   "sequence": 3,
-   "hash": "b0546cc806cdcfd2",
+   "sequence": 4,
+   "hash": "2f4085f2ff826182",
    "created": "2026-09-25T22:56:06Z",
-   "last_modified": "2026-09-26T02:36:08Z"
+   "last_modified": "2026-11-29T20:40:48Z"
   },
   "2026-27/basketball-men/euroleague/r20": {
    "uid": "2026-27-basketball-men-euroleague-r20-home@beyzakiper.github.io",
@@ -1990,10 +1990,10 @@
   },
   "2026-27/basketball-men/euroleague/r24": {
    "uid": "2026-27-basketball-men-euroleague-r24-home@beyzakiper.github.io",
-   "sequence": 3,
-   "hash": "ad0416ebd4a977c4",
+   "sequence": 4,
+   "hash": "2bb9541fb26d221b",
    "created": "2026-09-25T22:56:06Z",
-   "last_modified": "2026-09-26T02:36:08Z"
+   "last_modified": "2026-11-29T20:40:48Z"
   },
   "2026-27/basketball-men/euroleague/r25": {
    "uid": "2026-27-basketball-men-euroleague-r25-home@beyzakiper.github.io",
@@ -2074,10 +2074,10 @@
   },
   "2026-27/basketball-men/euroleague/r36": {
    "uid": "2026-27-basketball-men-euroleague-r36-home@beyzakiper.github.io",
-   "sequence": 3,
-   "hash": "c7b3598a4efd8012",
+   "sequence": 4,
+   "hash": "e35f2e39d791b65c",
    "created": "2026-09-25T22:56:06Z",
-   "last_modified": "2026-09-26T02:36:08Z"
+   "last_modified": "2026-11-29T20:40:48Z"
   },
   "2026-27/basketball-men/euroleague/r37": {
    "uid": "2026-27-basketball-men-euroleague-r37-away@beyzakiper.github.io",

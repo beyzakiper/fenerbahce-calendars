@@ -252,9 +252,9 @@
      "day": null,
      "venue": "TVF Burhan Felek Vestel Voleybol Salonu",
      "city": "İstanbul",
-     "status": "scheduled",
-     "home_score": null,
-     "away_score": null,
+     "status": "finished",
+     "home_score": 3,
+     "away_score": 0,
      "score_note": "",
      "url": "",
      "source": "tvf",
@@ -718,10 +718,10 @@
   },
   "2026-27/volleyball-women/sultanlar-ligi/r11": {
    "uid": "2026-27-volleyball-women-sultanlar-ligi-r11-home@beyzakiper.github.io",
-   "sequence": 2,
-   "hash": "60cc9d14c7d40d0f",
+   "sequence": 3,
+   "hash": "d268085f16284d6e",
    "created": "2026-09-25T22:55:57Z",
-   "last_modified": "2026-10-16T16:46:11Z"
+   "last_modified": "2026-11-29T20:40:48Z"
   },
   "2026-27/volleyball-women/sultanlar-ligi/r12": {
    "uid": "2026-27-volleyball-women-sultanlar-ligi-r12-away@beyzakiper.github.io",
