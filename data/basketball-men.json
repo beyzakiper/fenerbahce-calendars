@@ -1169,8 +1169,8 @@
      "away": "FENERBAHÇE TARFİN",
      "leg": "",
      "round_label": "13. Hafta",
-     "kickoff": null,
-     "day": "2026-12-26",
+     "kickoff": "2026-12-26T10:00:00Z",
+     "day": null,
      "venue": "Pamukkale Üniversitesi Spor Salonu",
      "city": "Denizli",
      "status": "scheduled",
@@ -1192,8 +1192,8 @@
      "away": "GALATASARAY MCT TECHNIC",
      "leg": "",
      "round_label": "14. Hafta",
-     "kickoff": null,
-     "day": "2027-01-02",
+     "kickoff": "2027-01-02T12:30:00Z",
+     "day": null,
      "venue": "Ülker Spor ve Etkinlik Salonu",
      "city": "İstanbul",
      "status": "scheduled",
@@ -1215,8 +1215,8 @@
      "away": "FENERBAHÇE TARFİN",
      "leg": "",
      "round_label": "15. Hafta",
-     "kickoff": null,
-     "day": "2027-01-09",
+     "kickoff": "2027-01-09T17:30:00Z",
+     "day": null,
      "venue": "Beşiktaş Akatlar Spor Kompleksi",
      "city": "İstanbul",
      "status": "scheduled",
@@ -1696,24 +1696,24 @@
   },
   "2026-27/basketball-men/basketbol-super-ligi/r13": {
    "uid": "2026-27-basketball-men-basketbol-super-ligi-r13-away@beyzakiper.github.io",
-   "sequence": 1,
-   "hash": "2dc6fbc101866757",
+   "sequence": 2,
+   "hash": "4a465624d9fa8476",
    "created": "2026-09-25T22:56:06Z",
-   "last_modified": "2026-09-26T01:41:22Z"
+   "last_modified": "2026-12-04T20:58:54Z"
   },
   "2026-27/basketball-men/basketbol-super-ligi/r14": {
    "uid": "2026-27-basketball-men-basketbol-super-ligi-r14-home@beyzakiper.github.io",
-   "sequence": 1,
-   "hash": "57d7ebe8daac42a0",
+   "sequence": 2,
+   "hash": "ed531435d4b2867a",
    "created": "2026-09-25T22:56:06Z",
-   "last_modified": "2026-09-26T01:41:22Z"
+   "last_modified": "2026-12-04T20:58:54Z"
   },
   "2026-27/basketball-men/basketbol-super-ligi/r15": {
    "uid": "2026-27-basketball-men-basketbol-super-ligi-r15-away@beyzakiper.github.io",
-   "sequence": 1,
-   "hash": "00d058ced199b45f",
+   "sequence": 2,
+   "hash": "4c88685486bc10f9",
    "created": "2026-09-25T22:56:06Z",
-   "last_modified": "2026-09-26T01:41:22Z"
+   "last_modified": "2026-12-04T20:58:54Z"
   },
   "2026-27/basketball-men/basketbol-super-ligi/r16": {
    "uid": "2026-27-basketball-men-basketbol-super-ligi-r16-home@beyzakiper.github.io",
