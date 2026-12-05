@@ -202,9 +202,9 @@
      "day": null,
      "venue": "TVF Burhan Felek Vestel Voleybol Salonu",
      "city": "İstanbul",
-     "status": "scheduled",
-     "home_score": null,
-     "away_score": null,
+     "status": "finished",
+     "home_score": 3,
+     "away_score": 0,
      "score_note": "",
      "url": "",
      "source": "tvf",
@@ -720,10 +720,10 @@
   },
   "2026-27/volleyball-men/efeler-ligi/r09": {
    "uid": "2026-27-volleyball-men-efeler-ligi-r09-home@beyzakiper.github.io",
-   "sequence": 3,
-   "hash": "089bf7863ba6d1f6",
+   "sequence": 4,
+   "hash": "702b395fdde80dce",
    "created": "2026-09-25T23:58:48Z",
-   "last_modified": "2026-11-09T06:49:51Z"
+   "last_modified": "2026-12-05T20:40:52Z"
   },
   "2026-27/volleyball-men/efeler-ligi/r10": {
    "uid": "2026-27-volleyball-men-efeler-ligi-r10-away@beyzakiper.github.io",
