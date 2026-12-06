@@ -1104,9 +1104,9 @@
      "day": null,
      "venue": "Ülker Spor ve Etkinlik Salonu",
      "city": "İstanbul",
-     "status": "scheduled",
-     "home_score": null,
-     "away_score": null,
+     "status": "finished",
+     "home_score": 105,
+     "away_score": 74,
      "score_note": "",
      "url": "",
      "source": "tbf",
@@ -1675,10 +1675,10 @@
   },
   "2026-27/basketball-men/basketbol-super-ligi/r10": {
    "uid": "2026-27-basketball-men-basketbol-super-ligi-r10-home@beyzakiper.github.io",
-   "sequence": 2,
-   "hash": "8df1daff61e76c2f",
+   "sequence": 3,
+   "hash": "f85a1bc1d309b181",
    "created": "2026-09-25T22:56:06Z",
-   "last_modified": "2026-10-06T18:28:13Z"
+   "last_modified": "2026-12-06T20:42:17Z"
   },
   "2026-27/basketball-men/basketbol-super-ligi/r11": {
    "uid": "2026-27-basketball-men-basketbol-super-ligi-r11-away@beyzakiper.github.io",
