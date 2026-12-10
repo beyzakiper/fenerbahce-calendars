@@ -794,8 +794,32 @@
    ]
   },
   "tff:turkiye-kupasi:cup": {
-   "count": 0,
-   "matches": []
+   "count": 1,
+   "matches": [
+    {
+     "team": "football-men",
+     "competition": "turkiye-kupasi",
+     "stage": "5-tur",
+     "side": "home",
+     "home": "FENERBAHÇE A.Ş.",
+     "away": "ERZİNCAN FUTBOL YATIRIMLARI A.Ş.",
+     "leg": "",
+     "round_label": "5. Tur",
+     "kickoff": "2026-12-22T17:30:00Z",
+     "day": null,
+     "venue": "Chobani Stadyumu FB Şükrü Saracoğlu Spor Kompleksi",
+     "city": "",
+     "status": "scheduled",
+     "home_score": null,
+     "away_score": null,
+     "score_note": "",
+     "url": "https://www.tff.org/Default.aspx?pageId=29&macId=376879",
+     "source": "tff",
+     "source_id": "376879",
+     "extra": {},
+     "season": "2026-27"
+    }
+   ]
   },
   "uefa:uefa-avrupa-ligi+uefa-konferans-ligi+uefa-sampiyonlar-ligi+uefa-super-kupa": {
    "count": 14,
@@ -928,9 +952,9 @@
      "day": null,
      "venue": "Oberösterreich Arena",
      "city": "Linz",
-     "status": "scheduled",
-     "home_score": null,
-     "away_score": null,
+     "status": "finished",
+     "home_score": 2,
+     "away_score": 2,
      "score_note": "",
      "url": "https://www.uefa.com/uefachampionsleague/match/2049659/",
      "source": "uefa",
@@ -1364,6 +1388,13 @@
    "created": "2026-09-25T22:56:06Z",
    "last_modified": "2026-09-26T02:36:08Z"
   },
+  "2026-27/football-men/turkiye-kupasi/5-tur": {
+   "uid": "2026-27-football-men-turkiye-kupasi-5-tur-home@beyzakiper.github.io",
+   "sequence": 0,
+   "hash": "71e8a644cf858cff",
+   "created": "2026-12-10T03:18:39Z",
+   "last_modified": "2026-12-10T03:18:39Z"
+  },
   "2026-27/football-men/uefa-sampiyonlar-ligi/league-md1": {
    "uid": "2026-27-football-men-uefa-sampiyonlar-ligi-league-md1-home@beyzakiper.github.io",
    "sequence": 3,
@@ -1401,10 +1432,10 @@
   },
   "2026-27/football-men/uefa-sampiyonlar-ligi/league-md6": {
    "uid": "2026-27-football-men-uefa-sampiyonlar-ligi-league-md6-away@beyzakiper.github.io",
-   "sequence": 3,
-   "hash": "257db07eb6aa041d",
+   "sequence": 4,
+   "hash": "da2e806ef72023f5",
    "created": "2026-09-25T22:56:06Z",
-   "last_modified": "2026-09-26T02:36:08Z"
+   "last_modified": "2026-12-10T03:18:39Z"
   },
   "2026-27/football-men/uefa-sampiyonlar-ligi/league-md7": {
    "uid": "2026-27-football-men-uefa-sampiyonlar-ligi-league-md7-home@beyzakiper.github.io",
