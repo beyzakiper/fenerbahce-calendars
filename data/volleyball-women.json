@@ -298,9 +298,9 @@
      "day": null,
      "venue": "Aksaray Spor Salonu",
      "city": "Aksaray",
-     "status": "scheduled",
-     "home_score": null,
-     "away_score": null,
+     "status": "finished",
+     "home_score": 1,
+     "away_score": 3,
      "score_note": "",
      "url": "",
      "source": "tvf",
@@ -916,10 +916,10 @@
   },
   "2026-27/volleyball-women/sultanlar-ligi/r13": {
    "uid": "2026-27-volleyball-women-sultanlar-ligi-r13-away@beyzakiper.github.io",
-   "sequence": 2,
-   "hash": "cd800648d304dae7",
+   "sequence": 3,
+   "hash": "9540b4e2d6ea1c02",
    "created": "2026-09-25T22:55:57Z",
-   "last_modified": "2026-11-02T21:46:54Z"
+   "last_modified": "2026-12-13T21:55:40Z"
   },
   "2026-27/volleyball-women/sultanlar-ligi/r14": {
    "uid": "2026-27-volleyball-women-sultanlar-ligi-r14-away@beyzakiper.github.io",

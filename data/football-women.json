@@ -294,9 +294,9 @@
      "day": null,
      "venue": "Kadir Özcan Tesisleri Çim Saha",
      "city": "Trabzon - Ortahis",
-     "status": "scheduled",
-     "home_score": null,
-     "away_score": null,
+     "status": "finished",
+     "home_score": 1,
+     "away_score": 1,
      "score_note": "",
      "url": "https://www.tff.org/Default.aspx?pageId=29&macId=320690",
      "source": "tff",
@@ -928,10 +928,10 @@
   },
   "2026-27/football-women/kadin-futbol-super-ligi/r13": {
    "uid": "2026-27-football-women-kadin-futbol-super-ligi-r13-away@beyzakiper.github.io",
-   "sequence": 3,
-   "hash": "544e1e58b1fa887c",
+   "sequence": 4,
+   "hash": "d07d0382e42a5dd6",
    "created": "2026-09-26T00:01:20Z",
-   "last_modified": "2026-11-17T21:09:27Z"
+   "last_modified": "2026-12-13T21:55:40Z"
   },
   "2026-27/football-women/kadin-futbol-super-ligi/r14": {
    "uid": "2026-27-football-women-kadin-futbol-super-ligi-r14-home@beyzakiper.github.io",
