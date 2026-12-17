@@ -340,9 +340,9 @@
      "day": null,
      "venue": "Ulker Sports And Event Hall",
      "city": "",
-     "status": "scheduled",
-     "home_score": null,
-     "away_score": null,
+     "status": "finished",
+     "home_score": 95,
+     "away_score": 85,
      "score_note": "",
      "url": "https://www.euroleaguebasketball.net/euroleague/game-center/2026/g/144/",
      "source": "euroleague",
@@ -363,9 +363,9 @@
      "day": null,
      "venue": "Ulker Sports And Event Hall",
      "city": "",
-     "status": "scheduled",
-     "home_score": null,
-     "away_score": null,
+     "status": "finished",
+     "home_score": 86,
+     "away_score": 79,
      "score_note": "",
      "url": "https://www.euroleaguebasketball.net/euroleague/game-center/2026/g/155/",
      "source": "euroleague",
@@ -386,9 +386,9 @@
      "day": null,
      "venue": "Bmw Park",
      "city": "",
-     "status": "scheduled",
-     "home_score": null,
-     "away_score": null,
+     "status": "finished",
+     "home_score": 75,
+     "away_score": 65,
      "score_note": "",
      "url": "https://www.euroleaguebasketball.net/euroleague/game-center/2026/g/164/",
      "source": "euroleague",
@@ -683,7 +683,7 @@
      "round_label": "30. Hafta",
      "kickoff": "2027-03-09T19:30:00Z",
      "day": null,
-     "venue": "Virtus Arena",
+     "venue": "Unipol Hall",
      "city": "",
      "status": "scheduled",
      "home_score": null,
@@ -1927,24 +1927,24 @@
   },
   "2026-27/basketball-men/euroleague/r15": {
    "uid": "2026-27-basketball-men-euroleague-r15-home@beyzakiper.github.io",
-   "sequence": 3,
-   "hash": "a666f69748406137",
+   "sequence": 4,
+   "hash": "f078578ac3a6551b",
    "created": "2026-09-25T22:56:06Z",
-   "last_modified": "2026-09-26T02:36:08Z"
+   "last_modified": "2026-12-17T06:05:46Z"
   },
   "2026-27/basketball-men/euroleague/r16": {
    "uid": "2026-27-basketball-men-euroleague-r16-home@beyzakiper.github.io",
-   "sequence": 3,
-   "hash": "c159f1fa138a84fb",
+   "sequence": 4,
+   "hash": "4ab60aa5190638ff",
    "created": "2026-09-25T22:56:06Z",
-   "last_modified": "2026-09-26T02:36:08Z"
+   "last_modified": "2026-12-17T06:05:46Z"
   },
   "2026-27/basketball-men/euroleague/r17": {
    "uid": "2026-27-basketball-men-euroleague-r17-home@beyzakiper.github.io",
-   "sequence": 4,
-   "hash": "3667327305ebe948",
+   "sequence": 5,
+   "hash": "2205f3762664b806",
    "created": "2026-09-25T22:56:06Z",
-   "last_modified": "2026-11-29T20:40:48Z"
+   "last_modified": "2026-12-17T06:05:46Z"
   },
   "2026-27/basketball-men/euroleague/r18": {
    "uid": "2026-27-basketball-men-euroleague-r18-home@beyzakiper.github.io",
@@ -2032,10 +2032,10 @@
   },
   "2026-27/basketball-men/euroleague/r30": {
    "uid": "2026-27-basketball-men-euroleague-r30-away@beyzakiper.github.io",
-   "sequence": 3,
-   "hash": "ecd263901da499b5",
+   "sequence": 4,
+   "hash": "fe9e763ef043d376",
    "created": "2026-09-25T22:56:06Z",
-   "last_modified": "2026-09-26T02:36:08Z"
+   "last_modified": "2026-12-17T06:05:46Z"
   },
   "2026-27/basketball-men/euroleague/r31": {
    "uid": "2026-27-basketball-men-euroleague-r31-home@beyzakiper.github.io",
