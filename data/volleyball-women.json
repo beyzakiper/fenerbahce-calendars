@@ -690,7 +690,7 @@
      "away": "FENERBAHÇE MEDICANA",
      "leg": "",
      "round_label": "12. Hafta",
-     "kickoff": "2027-01-06T15:00:00Z",
+     "kickoff": "2027-01-06T14:00:00Z",
      "day": null,
      "venue": "Vakıfbank Spor Sarayı",
      "city": "İstanbul",
@@ -805,7 +805,7 @@
      "away": "ZEREN SPOR",
      "leg": "",
      "round_label": "17. Hafta",
-     "kickoff": "2027-01-16T16:00:00Z",
+     "kickoff": "2027-01-16T10:00:00Z",
      "day": null,
      "venue": "TVF Burhan Felek Vestel Voleybol Salonu",
      "city": "İstanbul",
@@ -909,10 +909,10 @@
   },
   "2026-27/volleyball-women/sultanlar-ligi/r12": {
    "uid": "2026-27-volleyball-women-sultanlar-ligi-r12-away@beyzakiper.github.io",
-   "sequence": 2,
-   "hash": "090f5346cd3613bb",
+   "sequence": 3,
+   "hash": "77ea4f0f497dfed3",
    "created": "2026-09-25T22:55:57Z",
-   "last_modified": "2026-12-08T18:45:27Z"
+   "last_modified": "2026-12-17T22:14:53Z"
   },
   "2026-27/volleyball-women/sultanlar-ligi/r13": {
    "uid": "2026-27-volleyball-women-sultanlar-ligi-r13-away@beyzakiper.github.io",
@@ -944,10 +944,10 @@
   },
   "2026-27/volleyball-women/sultanlar-ligi/r17": {
    "uid": "2026-27-volleyball-women-sultanlar-ligi-r17-home@beyzakiper.github.io",
-   "sequence": 2,
-   "hash": "891c8586562e6409",
+   "sequence": 3,
+   "hash": "5f87fb002d5cd9e1",
    "created": "2026-09-25T22:55:57Z",
-   "last_modified": "2026-12-08T18:45:27Z"
+   "last_modified": "2026-12-17T22:14:53Z"
   },
   "2026-27/volleyball-women/sultanlar-ligi/r18": {
    "uid": "2026-27-volleyball-women-sultanlar-ligi-r18-away@beyzakiper.github.io",

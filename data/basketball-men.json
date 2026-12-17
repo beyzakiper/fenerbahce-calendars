@@ -409,9 +409,9 @@
      "day": null,
      "venue": "Bmw Park",
      "city": "",
-     "status": "scheduled",
-     "home_score": null,
-     "away_score": null,
+     "status": "finished",
+     "home_score": 98,
+     "away_score": 85,
      "score_note": "",
      "url": "https://www.euroleaguebasketball.net/euroleague/game-center/2026/g/173/",
      "source": "euroleague",
@@ -1948,10 +1948,10 @@
   },
   "2026-27/basketball-men/euroleague/r18": {
    "uid": "2026-27-basketball-men-euroleague-r18-home@beyzakiper.github.io",
-   "sequence": 4,
-   "hash": "56a24a4937003fed",
+   "sequence": 5,
+   "hash": "9f557186d029d94e",
    "created": "2026-09-25T22:56:06Z",
-   "last_modified": "2026-11-29T20:40:48Z"
+   "last_modified": "2026-12-17T22:14:53Z"
   },
   "2026-27/basketball-men/euroleague/r19": {
    "uid": "2026-27-basketball-men-euroleague-r19-away@beyzakiper.github.io",
