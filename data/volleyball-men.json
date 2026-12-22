@@ -271,9 +271,9 @@
      "day": null,
      "venue": "Şehit Mustafa Özel Spor Salonu",
      "city": "İstanbul",
-     "status": "scheduled",
-     "home_score": null,
-     "away_score": null,
+     "status": "finished",
+     "home_score": 0,
+     "away_score": 3,
      "score_note": "",
      "url": "",
      "source": "tvf",
@@ -833,10 +833,10 @@
   },
   "2026-27/volleyball-men/efeler-ligi/r12": {
    "uid": "2026-27-volleyball-men-efeler-ligi-r12-away@beyzakiper.github.io",
-   "sequence": 1,
-   "hash": "7f048046f0bbdd7a",
+   "sequence": 2,
+   "hash": "a59c5cc0d95c503a",
    "created": "2026-09-25T23:58:48Z",
-   "last_modified": "2026-11-02T21:46:54Z"
+   "last_modified": "2026-12-22T14:19:47Z"
   },
   "2026-27/volleyball-men/efeler-ligi/r13": {
    "uid": "2026-27-volleyball-men-efeler-ligi-r13-away@beyzakiper.github.io",
