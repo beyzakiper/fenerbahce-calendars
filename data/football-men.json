@@ -809,9 +809,9 @@
      "day": null,
      "venue": "Chobani Stadyumu FB Şükrü Saracoğlu Spor Kompleksi",
      "city": "",
-     "status": "scheduled",
-     "home_score": null,
-     "away_score": null,
+     "status": "finished",
+     "home_score": 6,
+     "away_score": 1,
      "score_note": "",
      "url": "https://www.tff.org/Default.aspx?pageId=29&macId=376879",
      "source": "tff",
@@ -1390,10 +1390,10 @@
   },
   "2026-27/football-men/turkiye-kupasi/5-tur": {
    "uid": "2026-27-football-men-turkiye-kupasi-5-tur-home@beyzakiper.github.io",
-   "sequence": 0,
-   "hash": "71e8a644cf858cff",
+   "sequence": 1,
+   "hash": "7a02f6c87a2a7d51",
    "created": "2026-12-10T03:18:39Z",
-   "last_modified": "2026-12-10T03:18:39Z"
+   "last_modified": "2026-12-22T23:18:06Z"
   },
   "2026-27/football-men/uefa-sampiyonlar-ligi/league-md1": {
    "uid": "2026-27-football-men-uefa-sampiyonlar-ligi-league-md1-home@beyzakiper.github.io",
