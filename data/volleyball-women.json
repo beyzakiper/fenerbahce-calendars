@@ -403,7 +403,7 @@
    ]
   },
   "tvf_xlsx": {
-   "count": 18,
+   "count": 20,
    "matches": [
     {
      "team": "volleyball-women",
@@ -648,9 +648,9 @@
      "day": null,
      "venue": "TVF Atatürk Voleybol Spor Kompleksi",
      "city": "İzmir",
-     "status": "scheduled",
-     "home_score": null,
-     "away_score": null,
+     "status": "finished",
+     "home_score": 0,
+     "away_score": 3,
      "score_note": "",
      "url": "",
      "source": "tvf_xlsx",
@@ -818,6 +818,52 @@
      "source_id": "SUL26-LE117",
      "extra": {},
      "season": "2026-27"
+    },
+    {
+     "team": "volleyball-women",
+     "competition": "sultanlar-ligi",
+     "stage": "r18",
+     "side": "away",
+     "home": "ECZACIBAŞI PERON İSTANBUL",
+     "away": "FENERBAHÇE MEDICANA",
+     "leg": "",
+     "round_label": "18. Hafta",
+     "kickoff": "2027-01-23T13:00:00Z",
+     "day": null,
+     "venue": "Eczacıbaşı Spor Kulübü Hdı Sigorta Spor Salonu",
+     "city": "İstanbul",
+     "status": "scheduled",
+     "home_score": null,
+     "away_score": null,
+     "score_note": "",
+     "url": "",
+     "source": "tvf_xlsx",
+     "source_id": "SUL26-LE125",
+     "extra": {},
+     "season": "2026-27"
+    },
+    {
+     "team": "volleyball-women",
+     "competition": "sultanlar-ligi",
+     "stage": "r19",
+     "side": "home",
+     "home": "FENERBAHÇE MEDICANA",
+     "away": "GALATASARAY DAIKIN",
+     "leg": "",
+     "round_label": "19. Hafta",
+     "kickoff": "2027-01-31T10:00:00Z",
+     "day": null,
+     "venue": "TVF Burhan Felek Vestel Voleybol Salonu",
+     "city": "İstanbul",
+     "status": "scheduled",
+     "home_score": null,
+     "away_score": null,
+     "score_note": "",
+     "url": "",
+     "source": "tvf_xlsx",
+     "source_id": "SUL26-LE133",
+     "extra": {},
+     "season": "2026-27"
     }
    ]
   }
@@ -951,17 +997,17 @@
   },
   "2026-27/volleyball-women/sultanlar-ligi/r18": {
    "uid": "2026-27-volleyball-women-sultanlar-ligi-r18-away@beyzakiper.github.io",
-   "sequence": 1,
-   "hash": "913a28e279d1d689",
+   "sequence": 2,
+   "hash": "a6939db279a93579",
    "created": "2026-09-25T22:55:57Z",
-   "last_modified": "2026-09-25T22:57:29Z"
+   "last_modified": "2026-12-24T18:55:37Z"
   },
   "2026-27/volleyball-women/sultanlar-ligi/r19": {
    "uid": "2026-27-volleyball-women-sultanlar-ligi-r19-home@beyzakiper.github.io",
-   "sequence": 1,
-   "hash": "c77d0de557cc77f9",
+   "sequence": 2,
+   "hash": "2a7e01b9a37ef346",
    "created": "2026-09-25T22:55:57Z",
-   "last_modified": "2026-09-25T22:57:29Z"
+   "last_modified": "2026-12-24T18:55:37Z"
   },
   "2026-27/volleyball-women/sultanlar-ligi/r20": {
    "uid": "2026-27-volleyball-women-sultanlar-ligi-r20-away@beyzakiper.github.io",
