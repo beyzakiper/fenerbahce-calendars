@@ -7,7 +7,7 @@
    "matches": []
   },
   "tvf:sultanlar-ligi": {
-   "count": 17,
+   "count": 19,
    "matches": [
     {
      "team": "volleyball-women",
@@ -397,6 +397,52 @@
      "url": "",
      "source": "tvf",
      "source_id": "r17:fenerbahce medicana:zeren spor",
+     "extra": {},
+     "season": "2026-27"
+    },
+    {
+     "team": "volleyball-women",
+     "competition": "sultanlar-ligi",
+     "stage": "r18",
+     "side": "away",
+     "home": "ECZACIBAŞI PERON İSTANBUL",
+     "away": "FENERBAHÇE MEDICANA",
+     "leg": "",
+     "round_label": "18. Hafta",
+     "kickoff": "2027-01-23T13:00:00Z",
+     "day": null,
+     "venue": "Eczacıbaşı Spor Kulübü Hdı Sigorta Spor Salonu",
+     "city": "İstanbul",
+     "status": "scheduled",
+     "home_score": null,
+     "away_score": null,
+     "score_note": "",
+     "url": "",
+     "source": "tvf",
+     "source_id": "r18:eczacibasi peron istanbul:fenerbahce medicana",
+     "extra": {},
+     "season": "2026-27"
+    },
+    {
+     "team": "volleyball-women",
+     "competition": "sultanlar-ligi",
+     "stage": "r19",
+     "side": "home",
+     "home": "FENERBAHÇE MEDICANA",
+     "away": "GALATASARAY DAIKIN",
+     "leg": "",
+     "round_label": "19. Hafta",
+     "kickoff": "2027-01-31T10:00:00Z",
+     "day": null,
+     "venue": "TVF Burhan Felek Vestel Voleybol Salonu",
+     "city": "İstanbul",
+     "status": "scheduled",
+     "home_score": null,
+     "away_score": null,
+     "score_note": "",
+     "url": "",
+     "source": "tvf",
+     "source_id": "r19:fenerbahce medicana:galatasaray daikin",
      "extra": {},
      "season": "2026-27"
     }
